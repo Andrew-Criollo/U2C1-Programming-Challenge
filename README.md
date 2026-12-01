@@ -23,8 +23,6 @@ test here is a good sign but does not guarantee a full score. Read each
 problem in PROBLEMS.md carefully and make sure your methods work for any
 valid input, not just the examples.
 
-This requires Java 17+ and Maven installed locally. To check they're
-installed, run `java -version` and `mvn -version`.
 
 ### Running the tests
 
